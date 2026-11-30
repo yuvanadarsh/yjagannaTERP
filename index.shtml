@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Deployment</title>
+  </head>
+  <body>
+    <h1>Render Deployment</h1>
+    <p>Name: YOUR NAME</p>
+    <p>GitHub Location: <a href="https://github.com/yuvanadarsh/yjagannaTERP">https://github.com/yuvanadarsh/yjagannaTERP</a></p>
+    <p>Render Location: <a href="https://yjagannaterp.onrender.com/">https://yjagannaterp.onrender.com/</a></p>
+    <p><a href="https://yjagannaterp.onrender.com/clearCollection">Clearing Database Movies</a></p>
+    <p><a href="https://yjagannaterp.onrender.com/insertMovies">Inserting Movies</a></p>
+    <p><a href="https://yjagannaterp.onrender.com/listMovies">List Movies</a></p>
+  </body>
+</html>
